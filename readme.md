@@ -4,19 +4,19 @@
 
 WordPress does not allow to upload .swf files out of the box. This plugin adds SWF support to the media uploader.
 
-Visit our Website in order get more handy and <a href="https://www.inventivo.de/wordpress-agentur/wordpress-plugins">free WordPress Plugins</a>.
+Visit our Website in order get more handy and <a href="https://www.inventivo.de/webseiten/wordpress-plugins">free WordPress Plugins</a>.
 
 **Small and simple:**
 * Responsive - fits to all screens
 * Easy configuration
-* Lighweight code
+* Lightweight code
 
 **Get your copy of the Add SWF Support for Media Uploader Plugin now!**
 
 ### Prerequisites
 
 * WordPress 3.0 and later
-* Tested up to: 5.2.2 
+* Tested up to: 5.7.1
 
 ### Installing
 

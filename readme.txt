@@ -1,16 +1,17 @@
 === Add SWF Support for Media Uploader | inventivo ===
 Contributors: inventivogermany
 Plugin Name:  Add SWF Support for Media Uploader | inventivo
-Plugin URI:   https://www.inventivo.de/wordpress-agentur/wordpress-plugins
+Plugin URI:   https://www.inventivo.de/webseiten/wordpress-plugins
 Description:  Add SWF Support for Media Uploader
-Version:      0.0.3
+Version:      1.0.4
 Author:       Nils Harder
 Author URI:   https://www.inventivo.de
-Tags: svg, svg media uploader, upload svg
-Requires at least: 3.0
-Tested up to: 5.2.2
-Stable tag: 0.0.3
-Text Domain: inventivo-addsvgsupport
+Tags: swf, flash, media uploader, mime types, upload
+Requires at least: 5.0
+Requires PHP: 7.4
+Tested up to: 7.1
+Stable tag: 1.0.4
+Text Domain: inventivo-addswfsupport
 Domain Path: /languages
 License:      GPL2
 License URI:  https://www.gnu.org/licenses/gpl-2.0.html
@@ -20,14 +21,16 @@ Add SWF Support for Media Uploader
 
 == Description ==
 
-WordPress does not allow to upload .svg files out of the box. This plugin adds SWF support to the media uploader.
+PLEASE NOTE: This plugin is outdated. The SWF format is no longer played by any current browser, so there is no reason to use it in a new project. It is kept available and tested for existing installations that still manage SWF files in their media library.
 
-Visit our Website in order get more handy and <a href="https://www.inventivo.de/wordpress-agentur/wordpress-plugins">free WordPress Plugins</a>.
+WordPress does not allow to upload .swf files out of the box. This plugin adds SWF support to the media uploader.
+
+Visit our Website in order get more handy and <a href="https://www.inventivo.de/webseiten/wordpress-plugins">free WordPress Plugins</a>.
 
 Inventivo WordPress plugins are small and simple:
 - Responsive - fits to all screens
 - Easy configuration
-- Lighweight code
+- Lightweight code
 
 Get your Add SWF Support for Media Uploader Plugin now!
 
@@ -49,4 +52,7 @@ Use WordPress' Add New Plugin feature, searching "Add SWF Support for Media Uplo
 == Screenshots ==
 
 == Changelog ==
+
+1.0.4 Tested with WordPress 7.1 on PHP 7.4, 8.3 and 8.4, and marked as outdated because SWF is no longer played by any current browser. Removed an undefined variable that produced a warning every time the upload dialog was opened. Dismissing the admin notice now requires a valid nonce, which closes a request forgery gap without locking out editors and authors. The admin notice now links to a page that exists again, and its stylesheet uses a plugin specific handle so it no longer collides with our other plugins.
+1.0.2   Ability to dismiss admin notice persistently.
 0.0.3   Code cleanup
