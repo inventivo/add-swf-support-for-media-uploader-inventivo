@@ -33,15 +33,15 @@ Add additional notes about how to deploy this on a live system
 
 ## Built With
 
-* [WordPress](https://www.wordpress.org) - The famous Open Source CMS Software
+* [WordPress](https://wordpress.org) - The famous Open Source CMS Software
 
 ## Versioning
 
-For the versions available, see the [tags on this repository](https://github.com/your/project/tags). 
+For the versions available, see the [tags on this repository](https://github.com/inventivo/add-swf-support-for-media-uploader-inventivo/tags). 
 
 ## Authors
 
-* **Nils Harder** [inventivo](https://www.inventivo.de/seo-muenster)
+* **Nils Harder** [inventivo](https://www.inventivo.de/webseiten/wordpress-plugins)
 
 ## License
 
