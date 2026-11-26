@@ -9,7 +9,6 @@ Author URI:   https://www.inventivo.de
 Tags: swf, flash, media uploader, mime types, upload
 Requires at least: 5.0
 Requires PHP: 7.4
-Tested up to: 7.1
 Stable tag: 1.0.4
 Text Domain: inventivo-addswfsupport
 Domain Path: /languages

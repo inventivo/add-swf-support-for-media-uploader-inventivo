@@ -9,7 +9,7 @@ Author URI:   https://www.inventivo.de
 Tags: swf, flash, media uploader, mime types, upload
 Requires at least: 5.0
 Requires PHP: 7.4
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.0.4
 Text Domain: inventivo-addswfsupport
 Domain Path: /languages
@@ -17,7 +17,7 @@ License:      GPL2
 License URI:  https://www.gnu.org/licenses/gpl-2.0.html
 
 
-Add SWF Support for Media Uploader
+Allows administrators to upload Flash files with the .swf extension through the media uploader.
 
 == Description ==
 
