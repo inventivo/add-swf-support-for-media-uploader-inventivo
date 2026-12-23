@@ -3,13 +3,13 @@ Contributors: inventivogermany
 Plugin Name:  Add SWF Support for Media Uploader | inventivo
 Plugin URI:   https://www.inventivo.de/webseiten/wordpress-plugins
 Description:  Add SWF Support for Media Uploader
-Version:      1.0.4
+Version:      1.0.5
 Author:       Nils Harder
 Author URI:   https://www.inventivo.de
 Tags: swf, flash, media uploader, mime types, upload
 Requires at least: 5.0
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 Text Domain: inventivo-addswfsupport
 Domain Path: /languages
 License:      GPL2
@@ -59,11 +59,11 @@ class InventivoAddSwfSupport
     public function admin_notice_get_pro() {
         $user_id = get_current_user_id();
         if ( ! get_user_meta( $user_id, 'inv_notice_dismissed_addswfsupport' ) && ! get_user_meta( $user_id, 'inv_notice_dismissed' ) ) {
-            echo '<div class="notice notice-success is-dismissible">
+            echo '<div class="notice notice-success">
                 <div class="hreflang-x-default-tag-for-wpml-inventivo-wrapper">
                     <div class="hreflang-x-default-tag-for-wpml-inventivo-element">
                         <a href="https://www.inventivo.de/webseiten/wordpress-plugins" target="_blank">
-                            <img src="' . esc_url( plugins_url( 'admin/images/icon-256x256-1.png', __FILE__ ) ) . '" />
+                            <img src="' . esc_url( plugins_url( 'admin/images/icon-256x256-1.png', __FILE__ ) ) . '" alt="inventivo" />
                         </a>
                     </div>
                     <div class="hreflang-x-default-tag-for-wpml-inventivo-element">
@@ -76,7 +76,7 @@ class InventivoAddSwfSupport
                             See all our plugins
                             </a>
                             <br /><br />
-                            <a href="' . esc_url( wp_nonce_url( add_query_arg( 'inv-notice-dismissed', '1' ), 'inv_notice_dismiss' ) ) . '" style="color: #AAAAAA;">Dismiss</a>
+                            <a href="' . esc_url( wp_nonce_url( add_query_arg( 'inv-notice-dismissed', '1' ), 'inv_notice_dismiss' ) ) . '">Dismiss</a>
                         </p>
                     </div>
                 </div>
